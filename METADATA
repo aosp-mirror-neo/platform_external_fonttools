@@ -13,8 +13,9 @@ third_party {
   }
   homepage: "https://github.com/fonttools/fonttools"
   identifier {
-    type: "Archive"
-    value: "https://github.com/fonttools/fonttools/archive/4.49.0.zip"
-    version: "4.49.0"
+    type: "Git"
+    value: "https://github.com/fonttools/fonttools.git"
+    version: "e04402504243c8b470561ea5532e376c6bf2c1a4"
+    closest_version: "4.49.0"
   }
 }
